@@ -4,6 +4,12 @@
 
 ## 未发布
 
+（无）
+
+---
+
+## [0.41.0] - 2026-12-04
+
 ### 破坏性变更
 
 1. 原本所有“-1 表示不限制大小”的语义全部统一为 0。
@@ -11,6 +17,10 @@
 ### 新增
 
 1. 删除统计新增体积记录：任务汇总日志的“根据规则删除 N 项”现在附带显示删除的总体积，目录删除按递归大小计入。
+
+### 变更
+
+1. 优化了多个等待场景中的性能开销。
 
 ### 迁移指南
 
@@ -464,6 +474,7 @@ backup_dir = "/data/sync-backups"
 
 ---
 
+[0.41.0]: https://github.com/HexStan/SmartArchiver/releases/tag/v0.41.0
 [0.39.2]: https://github.com/HexStan/SmartArchiver/releases/tag/v0.39.2
 [0.29.3]: https://github.com/HexStan/SmartArchiver/releases/tag/v0.29.3
 [0.28.2]: https://github.com/HexStan/SmartArchiver/releases/tag/v0.28.2
