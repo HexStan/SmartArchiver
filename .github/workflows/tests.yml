@@ -44,7 +44,7 @@ jobs:
           - ubuntu-latest
           - macos-latest
           - windows-latest
-        # 3.16 尚未正式发布（PyInstaller 亦不支持其 beta），待进入 RC 后扩展
+        # 3.16 尚未正式发布，待发布后再择机添加支持
         python-version:
           - '3.15'
 
