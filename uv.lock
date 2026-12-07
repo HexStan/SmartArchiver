@@ -511,7 +511,7 @@ wheels = [
 
 [[package]]
 name = "smartarchiver"
-version = "0.42.0.dev0"
+version = "0.42.1.dev0"
 source = { virtual = "." }
 
 [package.dev-dependencies]
