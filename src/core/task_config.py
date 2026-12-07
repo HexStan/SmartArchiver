@@ -282,10 +282,13 @@ class SyncTaskConfig(TaskBase):
 TaskConfig = MoveCopyTaskConfig | RotateTaskConfig | SyncTaskConfig
 
 # mode → 配置模型的分派表（解析器使用；与 registry 的 mode → 处理器
-# 映射由同一组模式名驱动，不一致属编程错误，registry 有防御分支兜底）
-TASK_MODELS: dict[str, type[TaskConfig]] = {
-    "move": MoveCopyTaskConfig,
-    "copy": MoveCopyTaskConfig,
-    "rotate": RotateTaskConfig,
-    "sync": SyncTaskConfig,
-}
+# 映射由同一组模式名驱动，不一致属编程错误，registry 有防御分支兜底）。
+# frozendict（PEP 814）：加载期定型后只读的分派表，不可变且可哈希
+TASK_MODELS: frozendict[str, type[TaskConfig]] = frozendict(
+    {
+        "move": MoveCopyTaskConfig,
+        "copy": MoveCopyTaskConfig,
+        "rotate": RotateTaskConfig,
+        "sync": SyncTaskConfig,
+    }
+)
