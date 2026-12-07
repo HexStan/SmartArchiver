@@ -446,7 +446,7 @@ class SyncHandler(BaseTaskHandler):
         env: dict[str, str] | None = None
         if remote.password_file:
             try:
-                with open(remote.password_file, "r") as f:
+                with open(remote.password_file, "r", encoding="utf-8") as f:
                     password = f.read().strip()
                 env = os.environ.copy()
                 env["RCLONE_SFTP_PASS"] = password
