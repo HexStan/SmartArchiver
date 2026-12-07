@@ -24,14 +24,14 @@ SmartArchiver 解决的核心问题是：**“磁盘上有一堆文件，我想�
 
 ### 本地运行（客户端）
 
-需要 Python 3.14+。
+需要 Python 3.15+。
 
 ```bash
 # 1. 克隆项目
 git clone https://github.com/hexstan/smartarchiver.git
 cd smartarchiver
 
-# 2. 安装依赖（需 pip ≥ 25.1，Python 3.14 自带的 pip 已满足）
+# 2. 安装依赖（需 pip ≥ 25.1，Python 3.15 自带的 pip 已满足）
 pip install --group runtime
 
 # 3. 创建并编辑配置文件
@@ -119,7 +119,7 @@ python main.py --server stop   # 停止（中止进行中的传输并尽快退�
 
 #### 客户端 / HTTP 服务器镜像
 
-应用镜像基于 `python:3.14-slim-trixie`，已内置 `rsync` 与 `rclone`。GitHub Actions 自动构建 `linux/amd64` 和 `linux/arm64` 多架构镜像，发布到 `ghcr.io/hexstan/smartarchiver`。
+应用镜像基于 `python:3.15-slim-trixie`，已内置 `rsync` 与 `rclone`。GitHub Actions 自动构建 `linux/amd64` 和 `linux/arm64` 多架构镜像，发布到 `ghcr.io/hexstan/smartarchiver`。
 
 ```bash
 # 1. 创建并编辑配置文件
