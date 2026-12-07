@@ -83,6 +83,10 @@ python main.py run-once --quiet  # 让休眠中的实例立即执行一轮任务
    | macOS (Intel) | `SmartArchiver-<版本>-macos-amd64.zip` |
    | macOS (Apple Silicon) | `SmartArchiver-<版本>-macos-arm64.zip` |
 
+   > 由于 GitHub macOS Runner 资源紧张，现暂停提供 macOS 平台便携版，期间 macOS 用户可参照下文自行构建。
+   > 
+   > 注意：由于已经没有 macOS 环境可用于测试，不保证在该平台上的可用性。
+
 2. 解压后得到 `SmartArchiver` 目录，入口为：
    - **Windows**：`SmartArchiver.exe`
    - **macOS**：`SmartArchiver`（无后缀裸二进制）
