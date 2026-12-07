@@ -93,7 +93,6 @@ Docker 镜像的构建与推送由 CI（`.github/workflows/docker-publish.yml`�
 
 - 分支与版本 tag 均已在第 4 步一并推送，本步无需再推送。
 - CI 触发条件：推送且 `pyproject.toml` 的 version 字段相对上次推送有变更（任意分支均触发；`pyproject.toml` 的其他变更——如 Dependabot 依赖更新——不会触发）。若本次推送未变更 version（补发场景），手动触发：`gh workflow run docker-publish.yml --ref <分支名>`。
-- 确认构建成功：`gh run list --workflow=docker-publish.yml --limit 1`（或 `gh run watch`）；失败时报告维护者。
 
 构建以仓库根为 context（`docker build -f docker/app/Dockerfile .`），产物推送至 GHCR（镜像名 = 仓库名全小写）：
 
@@ -108,7 +107,6 @@ Docker 镜像的构建与推送由 CI（`.github/workflows/docker-publish.yml`�
 
 - 正式版：Release 创建（第 5 步）后，`.github/workflows/executable-release.yml` 自动构建 Windows × AMD64/ARM64 的 zip（内置 rclone）并附加至该 Release 的 Assets。
 - 开发版：任意分支推送带 `-dev` 后缀的 version 变更时，`.github/workflows/executable-dev.yml` 自动构建，产物仅输出至工作流 Artifacts（不发布）。
-- 确认构建成功：`gh run list --workflow=executable-release.yml --limit 1`（或 `executable-dev.yml`）；失败时报告维护者。
 
 ## 附录 A：CHANGELOG.md 格式
 
