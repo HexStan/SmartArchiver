@@ -46,7 +46,7 @@ Changelog = "https://github.com/HexStan/SmartArchiver/blob/dev/CHANGELOG.md"
 [dependency-groups]
 # 运行依赖：客户端 / 服务器模式的全部第三方库（Docker 镜像只装本组）
 runtime = [
-    "croniter==7.0.0",
+    "croniter==8.0.1",
     "flask==3.1.3",
     "humanize==4.17.0",
     "psutil==7.2.2",
@@ -63,8 +63,8 @@ dev = [
     # Pyrefly 的版本策略见下方 [tool.pyrefly] 头部注释
     "pyrefly==1.5.2",
     # typeshed 官方存根：psutil / croniter 未自带 py.typed，补齐后参与类型检查
-    "types-psutil==7.2.2.20261122",
-    "types-croniter==6.2.4.20261122",
+    "types-psutil==7.2.2.20261217",
+    "types-croniter==8.0.0.20261217",
     # flask 自带 py.typed；requests 2.34+ 自带内联类型，均无需存根
     # humanize / pydantic 自带 py.typed
 ]
